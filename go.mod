@@ -1,4 +1,4 @@
-module github.com/Yandex-Practicum/tracker
+module Fitness-tracker-sp4
 
 go 1.24.1
 
