@@ -71,7 +71,7 @@ func DayActionInfo(data string, weight, height float64) string {
 	steps, duration, err := parsePackage(data)
 	if err != nil {
 		log.Println(err)
-		return fmt.Sprintln(err)
+		return ""
 	} else if steps <= 0 || weight <= 0 || height <= 0 || duration <= 0 {
 		return ""
 	}
