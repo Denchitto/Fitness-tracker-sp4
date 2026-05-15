@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"log"
 
-	"github.com/Yandex-Practicum/tracker/internal/daysteps"
-	"github.com/Yandex-Practicum/tracker/internal/spentcalories"
+	"Fitness-tracker-sp4/internal/daysteps"
+	"Fitness-tracker-sp4/internal/spentcalories"
 )
 
 func main() {
